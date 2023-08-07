@@ -1,4 +1,6 @@
-![schema](https://github.com/BrandonVang/BV-Capstone/assets/126208956/1008f948-5846-43df-a8cb-f58e8c0b9fb0)
+
+![schema](https://github.com/BrandonVang/BV-Capstone/assets/126208956/75e11d89-4518-4d5e-a3d1-ff3ba992eaa7)
+
 
 ## `users`---this would be changed cuz we will get real features from appAcademy
 ```
@@ -48,3 +50,44 @@
 ```
 * `user_id ` references `users ` table
 * `post_id  ` references `posts  ` table
+
+## `likes`
+```
+----------------------------------------------------------------------------------|
+| column name   | data type    | details                                          |
+----------------------------------------------------------------------------------|
+| id            | integer      | not null, primary key                            |
+| user_id       | integer      | not null, indexed, foreign key (references User) |
+| post_id       | integer      | not null, indexed, foreign key (references Post) |
+----------------------------------------------------------------------------------|
+```
+* `user_id ` references `users ` table
+* `post_id  ` references `posts ` table
+
+
+## `follows`
+```
+----------------------------------------------------------------------------------|
+| column name   | data type    | details                                          |
+----------------------------------------------------------------------------------|
+| id            | integer      | not null, primary key                            |
+| community_id  | integer      | not null, indexed, foreign key (references User) |
+----------------------------------------------------------------------------------|
+```
+* `community_id ` references `users ` table
+
+
+
+## `medias`
+```
+--------------------------------------------------------------------------------------|
+| column name | data type | details                                                   |
+--------------------------------------------------------------------------------------|
+| id          | integer   | not null, primary key                                     |
+| post_id     | integer   | not null, indexed, foreign key (references posts)         |
+| media_type  | string    | not null (e.g., 'image', 'video')                         |
+| media_url   | string    | not null (URL to where the media is stored)               |
+--------------------------------------------------------------------------------------|
+```
+* `post_id  ` references `posts ` table
+
