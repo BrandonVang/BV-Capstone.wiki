@@ -1,3 +1,12 @@
+# Login 
+
+![LoginWireFrame](https://github.com/BrandonVang/BV-Capstone/assets/126208956/140f5f85-34f7-4408-be88-d97522089f97)
+
+
+# Sign Up
+![Signup Wireframe](https://github.com/BrandonVang/BV-Capstone/assets/126208956/c9474ac7-59e8-458b-aa94-730f8b3b9108)
+
+
 # All Post Home Page
 
 ![WireFrame 1](https://github.com/BrandonVang/BV-Capstone/assets/126208956/907b449b-935a-4b27-8a68-84ff141115a6)
