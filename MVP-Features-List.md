@@ -37,3 +37,11 @@ Bumblr, a Tumblr replica, is a platform where users can share posts, engage in d
 * Users have a drop-down menu of the community they have joined under Home
 * User can go to that specific community and display feeds only for that community
 
+
+## 6. (Bonus Search Filter)
+
+* Filter out posts on what is submitted
+
+## 7. (Notifications)
+
+* Notify the user when a new post is made on the community they joined
