@@ -42,6 +42,6 @@ Bumblr, a Tumblr replica, is a platform where users can share posts, engage in d
 
 * Filter out posts on what is submitted
 
-## 7. (Notifications)
+## 7. (Bonus Notifications)
 
 * Notify the user when a new post is made on the community they joined
