@@ -70,3 +70,32 @@
 
 * Users can delete a specific comment from a post.
   - `DELETE api/comments/<comment_id>`
+
+
+
+## Likes
+
+* Users can retrieve all dislikes given by the currently logged-in user.
+  - `GET api/likes/users/current/dislikes`
+
+* Users can retrieve all likes given by the currently logged-in user.
+  - `GET api/likes/users/current/likes`
+
+* Users can like a specific post.
+  - `POST api/likes/<post_id>/likes`
+
+* Users can unlike a specific post.
+  - `DELETE api/likes/<like_id>`
+
+---
+
+## Follows
+
+* Logged-in users can retrieve a list of communities they have joined.
+  - `GET api/follows/following`
+
+* Logged-in users can join a community.
+  - `POST api/follows/<user_id>`
+
+* Logged-in users can leave a community.
+  - `DELETE api/follows/<user_id>`
