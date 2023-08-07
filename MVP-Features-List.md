@@ -24,3 +24,16 @@ Bumblr, a Tumblr replica, is a platform where users can share posts, engage in d
 * Users can update or delete their own comments.
 * Each comment displays its author and content.
 * Comments are displayed beneath the post they are associated with.
+
+## 4. Likes
+
+* Users can like and dislike posts.
+* Each post displays a count of its likes.
+
+
+## 5. Community
+
+* Users can join and unjoin other communities.
+* Users have a drop-down menu of the community they have joined under Home
+* User can go to that specific community and display feeds only for that community
+
