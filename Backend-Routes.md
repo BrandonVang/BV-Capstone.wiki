@@ -89,7 +89,7 @@
 
 ---
 
-## Follows
+## Community
 
 * Logged-in users can retrieve a list of communities they have joined.
   - `GET api/follows/following`
