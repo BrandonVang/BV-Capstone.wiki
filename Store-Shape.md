@@ -1,3 +1,4 @@
+```store = {
   session: {},
   posts: {
      allPosts: {},
@@ -6,6 +7,7 @@
   },
 
   comments: {
+   
     post: {
      postData
     },
