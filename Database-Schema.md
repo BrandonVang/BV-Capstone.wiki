@@ -64,7 +64,7 @@
 * `post_id  ` references `posts ` table
 
 
-## `follows`
+## `Community`
 ```
 ----------------------------------------------------------------------------------|
 | column name   | data type    | details                                          |
