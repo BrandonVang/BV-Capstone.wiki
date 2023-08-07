@@ -3,7 +3,7 @@
 ![WireFrame 1](https://github.com/BrandonVang/BV-Capstone/assets/126208956/907b449b-935a-4b27-8a68-84ff141115a6)
 
 
-# Specifi Post
+# Specific Post
 
 ![WireFrame2](https://github.com/BrandonVang/BV-Capstone/assets/126208956/3f40b091-434c-48d7-8ffc-504f89af6d21)
 
