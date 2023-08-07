@@ -17,8 +17,7 @@
 | posts         | relationship | one-to-many with Post                     |
 | comments      | relationship | one-to-many with Comment                  |
 | likes         | relationship | one-to-many with Like                     |
-| followers     | relationship | many-to-many with User (self-referential) |
-| following     | relationship | many-to-many with User (self-referential) |
+| community    | relationship | many-to-many with User (self-referential) |
 
 ## `posts`
 ```
