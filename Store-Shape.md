@@ -15,4 +15,9 @@
      userData
     },
   },
+Communities: {
+   allCommunities: {},
+   userCommunities: {}
+}
+
 };```
